@@ -125,9 +125,22 @@ p, li { overflow-wrap: anywhere; }
 .prose-content .button { margin-top: .6rem; }
 .contact-block { padding: clamp(1.25rem, 4vw, 2.4rem); border-radius: var(--radius); background: var(--soft); }
 .screenshot-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-.screenshot-slot { display: grid; gap: .2rem; padding: 1.1rem; border: 1px dashed var(--line); border-radius: 1rem; }
-.screenshot-slot span { color: var(--muted); font-size: .9rem; }
-.screenshot-grid img { width: 100%; height: auto; border-radius: .8rem; }
+.screenshot-featured { grid-template-columns: minmax(0, 1.15fr) minmax(0, .7fr) minmax(0, 1.15fr); }
+.screenshot-card { min-width: 0; margin: 0; padding: .6rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--panel); }
+.screenshot-media { display: grid; place-items: center; height: clamp(11rem, 21vw, 15.75rem); border-radius: .65rem; background: #14131a; }
+.screenshot-media img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: contain; border-radius: .65rem; }
+.screenshot-card figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .25rem .75rem; padding: .65rem .25rem .1rem; font-size: .9rem; }
+.screenshot-card figcaption strong { color: var(--ink); }
+.screenshot-more { margin-block-start: .85rem; border: 1px solid var(--line); border-radius: 1rem; padding: .85rem 1rem; background: var(--panel); }
+.screenshot-more summary { cursor: pointer; color: var(--accent); font-weight: 650; }
+.screenshot-platform { display: grid; gap: .7rem; margin-block-start: 1.1rem; }
+@media (max-width: 48rem) {
+  .screenshot-featured { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .screenshot-media { height: clamp(8rem, 30vw, 13rem); }
+}
+@media (max-width: 35rem) {
+  .screenshot-media { height: clamp(12rem, 64vw, 18rem); }
+}
 .site-footer { padding-block: 1.2rem; border-top: 1px solid var(--line); font-size: .9rem; }
 .site-footer a { color: var(--muted); }
 .site-footer a:hover { color: var(--accent-hover); }
@@ -144,7 +157,7 @@ p, li { overflow-wrap: anywhere; }
   nav ul { justify-content: space-between; gap: .15rem .65rem; }
   .hero-art, .product .art { aspect-ratio: 1.32; }
   .card-grid, .feature-grid { grid-template-columns: 1fr; }
-  .screenshot-grid { grid-template-columns: 1fr; }
+  .screenshot-grid, .screenshot-featured { grid-template-columns: 1fr; }
   .footer-inner { align-items: start; flex-direction: column; }
 }
 @media (prefers-reduced-motion: reduce) {
