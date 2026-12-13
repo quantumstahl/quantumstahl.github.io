@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="top" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#bffbed"/>
+      <stop offset="1" stop-color="#73dfd0"/>
+    </linearGradient>
+    <linearGradient id="left" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#52b9bc"/>
+      <stop offset="1" stop-color="#365e9c"/>
+    </linearGradient>
+    <linearGradient id="right" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#4663a6"/>
+      <stop offset="1" stop-color="#76d8d1"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#c6fff0" stroke-linejoin="round" stroke-width="1.5">
+    <path d="m120 28 79 46-79 46-79-46z" fill="url(#top)"/>
+    <path d="m41 74 79 46v92l-79-46z" fill="url(#left)"/>
+    <path d="m120 120 79-46v92l-79 46z" fill="url(#right)"/>
+    <path d="m81 51 79 46v92m0-138-79 46v92M41 120l79 46 79-46" fill="none" opacity=".58"/>
+  </g>
+  <g fill="#e1fff6">
+    <circle cx="120" cy="28" r="4"/><circle cx="199" cy="74" r="4"/>
+    <circle cx="41" cy="74" r="4"/><circle cx="120" cy="120" r="4"/>
+    <circle cx="120" cy="212" r="4"/><circle cx="199" cy="166" r="4"/><circle cx="41" cy="166" r="4"/>
+  </g>
+</svg>

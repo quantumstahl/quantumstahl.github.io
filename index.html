@@ -1,472 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Play fast browser games and tools built in JavaScript. No download required.">
-  <title>QuantumStahl – Play Games in Your Browser</title>
-
-  <link rel="icon" href="birdknight/images/swordguy.png">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-065VF585MD"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-065VF585MD');
-</script>
-  <style>
-    :root {
-      --primary: #3498db;
-      --primary-dark: #3498db;
-      --bg: #000d1a;
-      --card: #01193b;
-    }
-
-    body {
-      
-      font-family: 'Inter', sans-serif;
-      background: linear-gradient(to bottom right, var(--bg), #000d1a);
-      color: white;
-      text-align: center;
-      
-    }
-    .button{
-          background-color: #2ecc71;
-  border: none;
-  color: white;
-  padding: 15px 32px;
-  text-align: center;
-  text-decoration: none;
-  display: inline-block;
-  font-size: 16px;
-  cursor: pointer;
-        
-    }
-    section {
-        font-size: 10px;
-        
-    }
-    header {
-      
-        width: 101%;
-        min-height: 60vh; /* viktig */
-        background: url('headerbg.png') center/cover no-repeat;
-        position: relative;
-          display: flex;
-  flex-direction: column;
-  justify-content: center;
-  right:1%;
-  
-      }
-
-      header::before {
-        content: "";
-        position: absolute;
-        inset: 0;
-        background: rgba(0,0,0,0.15);
-      }
-
-      header * {
-        position: relative;
-      }
-
-    h1 {
-      font-size: 2.5em;
-      margin-bottom: 10px;
-    }
-
-    .subtitle {
-        margin: 10%;
-      font-size: 1.8em;  
-      color: #FFF;
-      margin-bottom: 50px;
-    }
-    .subtitle2{
-      font-size: 1.2em;  
-      color: #FFF;
-      margin-bottom: 50px;
-    }
-
-    .cta-buttons a {
-        display: inline-block;
-        margin: 10px;
-        padding: 14px 22px;
-        border-radius: 8px;
-        color: white;
-        text-decoration: none;
-        font-weight: bold;
-        transition: transform 0.2s ease, filter 0.2s ease;
-      }
-
-      .cta-buttons a:hover {
-        transform: scale(1.05);
-        filter: brightness(1.1);
-      }
-
-      /* Färger */
-      .btn-red {
-        background: #e74c3c;
-      }
-
-      .btn-blue {
-        background: #3498db;
-      }
-
-      .btn-green {
-        background: #27ae60;
-      }
-      .btn-yellow {
-        background: #D5B60A;
-      }
-
-    main {
-        
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-     
-    }
-
-    .section {
-  display: flex;
-  justify-content: center;
-
-}
-
-.project video {
-  max-width: 900px;
-  border-radius: 8px;
-}
-
-.project {
-  background: #1b2430;
-  padding: 20px;
-  border-radius: 12px;
-  margin: auto auto;
-  display: flex;
-  gap: 20px;
-  align-items: center;
-  max-width: 1200px;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
-}
-.project a {
-  display: inline-block;
-  margin-top: 10px;
-  padding: 10px 16px;
-  border-radius: 6px;
-
-  color: white;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-footer {
-  margin: 40px 0;
-  color: #999;
-}
-
-footer a {
-  color: #66ccff;
-  text-decoration: none;
-}
-.project-info {
-  padding: 10px 20px;
-}
-
-
-
-.project-info p {
-  margin: 0 0 20px;
-  line-height: 1.6;
-  color: #c7d2e0;
-}
-.project-info p strong {
-  color: #00bcd4;
-}
-.project-info a {
-
-  padding: 10px 18px;
-  border-radius: 6px;
-  font-weight: bold;
-  text-decoration: none;
-  display: inline-block;
-}
-
-.project-info a:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
-}
-
-
-@media (max-width: 900px) and (orientation: landscape) {
-  .section {
-    display: flex;
-    justify-content: center;
-    font-size: 10px;
-  }  
-  header {
-    min-height: 50vh;
-    padding: 12px;
-    background-position: center center;
-    
-  }
-
-  h1 {
-    font-size: clamp(1.6rem, 5vw, 3rem);
-    margin-bottom: 6px;
-  }
-
-  .subtitle {
-    font-size: clamp(0.9rem, 2vw, 1.2rem);
-    margin-bottom: 12px;
-    max-width: 90%;
-    top:55px;
-    margin-left: 5%;
-  }
-  .subtitle2 {
-    font-size: clamp(0.4rem, 2vw, 0.9rem);
-    margin-bottom: 12px;
-    max-width: 90%;
-    top:95px;
-    margin-left: 5%;
-  }
-  .cta-buttons {
-    gap: 8px;
-  }
-  .project-info{
-      font-size: 20px;
-      
-  }
-  .cta-buttons a {
-    padding: 10px 14px;
-    font-size: 0.95rem;
-  }
-  .project {
-    margin: 100px;  
-    flex-direction: column;
-    width: 50%;
-    margin: 20px auto;
-   
-  }
-.project video {
-  width:100%;
- 
-  border-radius: 8px;
-}
-      .project img {
-  width:100%;
-  max-width: 5px;
-  border-radius: 8px;
-}
-}
-
-
-@media (max-width: 700px){
-  .cta-buttons a {
-        font-size: 12px;
-        padding: 3px 3px;
-        top:90px;
-        margin: 5px;
-      }  
-      .section {
-  display: flex;
-  justify-content: center;
-  margin-left: 5px;
-}
-.project-info{
-      font-size: 15px;
-      
-  }
-  header {
-    min-height: 40vh;
-    padding: 40px 15px;
-    background-position: center top;
-    right:5%;
-  }
-  .subtitle {
-      top:70px;
-      font-size: 0.8em;  
-      color: #FFF;
-      margin-bottom: 20px;
-    }
-  .subtitle2 {
-      top:70px;
-      font-size: 0.6em;  
-      color: #FFF;
-      margin-bottom: 20px;
-    }  
-  .project {
-    margin: 100px;  
-    flex-direction: column;
-    width: 80%;
-    margin: 20px auto;
-    
-   
-  }
-
-  .project-info {
-    text-align: center;
-  }
-    .project {
-    flex-direction: column;
-  }
-
-  .project img {
-    width: 100%;
-  }
-}
-    .project img {
-  
-  max-width: 900px;
-  border-radius: 8px;
-}
-.project video {
-  width:100%;
- 
-  border-radius: 8px;
-}
-
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>QuantumStahl — Free creative tools for Apple devices</title>
+  <meta name="description" content="Explore Max’s free native creative apps for Mac, iPhone and iPad, from pixel art and image editing to 3D modeling.">
+  <link rel="canonical" href="https://quantumstahl.com/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="QuantumStahl">
+  <meta property="og:title" content="QuantumStahl — Free creative tools for Apple devices">
+  <meta property="og:description" content="Explore Max’s free native creative apps for Mac, iPhone and iPad, from pixel art and image editing to 3D modeling.">
+  <meta property="og:url" content="https://quantumstahl.com/">
+  <meta property="og:image" content="https://quantumstahl.com/assets/social.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="QuantumStahl, free creative tools for Apple devices">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
-
 <body>
-
-<header>
-
-  <p class="subtitle">Free browser games & tools for PC & mobile</p>
-  <p class="subtitle2">No install. No login. Just open and create.</p>
-
-  <div class="cta-buttons">
-    <a href="/pant3d/" class="btn-yellow" onclick="gtag('event','maxpaint3D_click')">Open MaxPaint3D</a>
-    <a href="/paint/" class="btn-green" onclick="gtag('event','maxpaint_click')">Open MaxPaint</a>
-    <a href="/birdRTS/" class="btn-red" onclick="gtag('event','rts_click')">Play Multiplayer RTS</a>
-    <a href="/birdknight/" class="btn-blue" onclick="gtag('event','birdknight_click')">Play Birdknight</a>
-    
-  </div>
-</header>
-
-<main>
-  <h2>🛠 Creative Tools</h2>  
-  <div class="section">
-    <div class="project">
-      <img src="thumbs/maxpaint3d.png" alt="MaxPaint">
-      <div class="project-info">
-      <h3>MaxPaint3D</h3>
-      <p>A simple browser-based low poly 3D editor for creating game assets. Build with primitives, groups, colors, undo/redo, save/load, GLB export, and animation tools.</p>
-      <a href="/pant3d/" class="btn-yellow" onclick="gtag('event','maxpaint3D_click')">Open</a>
-      </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/"><img src="/assets/favicon.svg" alt="" width="31" height="31">QuantumStahl</a>
+      <nav aria-label="Main"><ul><li><a href="/" aria-current="page">Home</a></li><li><a href="/apps/">Apps</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
     </div>
-  </div>     
-  <h2> </h2>
-  <div class="section">
-    
+  </header>
+  <main id="main" tabindex="-1">
 
-    <div class="project">
-      <img src="thumbs/paint.png" alt="MaxPaint">
-      <div class="project-info">
-      <h3>MaxPaint</h3>
-      <p>Draw using mouse or touch. Simple and powerful browser paint tool.</p>
-      <a href="/paint/" class="btn-green" onclick="gtag('event','maxpaint_click')">Open</a>
+    <section class="wrap hero" aria-labelledby="home-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Independent apps by Max</p>
+        <h1 id="home-title">Free creative tools for Mac, iPhone and iPad.</h1>
+        <p class="lead">Built for creativity. Designed for simplicity.</p>
+        <div class="actions">
+          <a class="button" href="/apps/">Explore the apps <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="/about/">About Max</a>
+        </div>
       </div>
-    </div>
-  </div>
- 
-    
-    <h2>🎮 Games</h2>
-  <div class="section">
-    
-
-    <div class="project">
-        
-    <video autoplay muted loop playsinline poster="thumbs/rts.png">
-    <source src="thumbs/rts.mp4" type="video/mp4">
-    </video>    
-        
-
-
-  <div class="project-info">
-    <h3>Birdknight Multiplayer</h3>
-    <p><strong>Fast-paced RTS</strong>. Birds vs Rats. Play online.</p>
-    <a href="/birdRTS/" class="btn-red" onclick="gtag('event','rts_click')">Play Now</a>
-  </div>
-</div>
-  </div>
-    <h2> </h2>
-  <div class="section">
-    
-
-    <div class="project">
-      <video autoplay muted loop playsinline poster="thumbs/bird.png">
-    <source src="thumbs/bird.mp4" type="video/mp4">
-    </video>   
-      <div class="project-info">
-      <h3>Birdknight</h3>
-      <p><strong>2D platformer</strong> with sword combat.</p>
-      <a href="/birdknight/" class="btn-blue" onclick="gtag('event','birdknight_click')">Play Now</a>
+      <div class="art hero-art" aria-hidden="true">
+        <img class="art-icon" src="/assets/maxpaint-icon.png" alt="" width="256" height="256">
+        <img class="hero-mark" src="/assets/maxpaint3d-mark.svg" width="240" height="240" alt="">
+        <span class="spark"></span>
       </div>
-    </div>
-  </div>
-  <h2> </h2>
-  <div class="section">
-    
-
-    <div class="project">
-      <div class="project-info">
-      <h3>Test</h3>
-      <p>Testing new game: Cat Adventure</p>
-      <a href="/test3d/" class="btn-blue">Play Now</a>
+    </section>
+    <section class="wrap section" aria-labelledby="apps-title">
+      <div class="section-head"><h2 id="apps-title">The apps</h2></div>
+      <div class="card-grid">
+        <article class="app-card">
+          <div class="art paint-art"><img class="art-icon" src="/assets/maxpaint-icon.png" alt="" width="256" height="256"></div>
+          <div class="card-content">
+            <p class="eyebrow">In TestFlight</p>
+            <h3>MaxPaint</h3>
+            <p>Paint pixel art, edit images, and build seamless textures with tools that feel at home on your Apple devices.</p>
+            <a class="text-link" href="/maxpaint/">Explore MaxPaint&nbsp;<span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="app-card">
+          <div class="art mesh-art"><img class="art-icon" src="/assets/maxpaint3d-mark.svg" alt="" width="240" height="240"></div>
+          <div class="card-content">
+            <p class="eyebrow">Under development</p>
+            <h3>MaxPaint3D</h3>
+            <p>A native 3D modeler in the making, starting with a Metal viewport and simple tools for shaping scenes.</p>
+            <a class="text-link" href="/maxpaint3d/">Explore MaxPaint3D&nbsp;<span aria-hidden="true">→</span></a>
+          </div>
+        </article>
       </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>QuantumStahl · Apps by Max</p>
+      <ul class="footer-links">
+        <li><a href="/maxpaint/privacy.html">MaxPaint Privacy</a></li>
+        <li><a href="/maxpaint/support.html">MaxPaint Support</a></li>
+      </ul>
     </div>
-  </div>
-    <h2> </h2>
-  <div class="section">
-    
-
-    <div class="project">
-      <div class="project-info">
-      <h3>Test</h3>
-      <p>Testing WorldEditor</p>
-      <a href="/world/" class="btn-blue">Play Now</a>
-      </div>
-    </div>
-  </div>
-  
-<h2>👤 About</h2>
-  <div class="section">
-    
-    <p>
-      I'm Max, I build browser games and tools in JavaScript.
-      Everything runs directly in the browser with no downloads.
-    </p>
-
-  </div>
-
-</main>
-
-<section>
-    
-  <h3>Changelog</h3>
-  <ul>
-    <li><strong>2026-05-11:</strong> Added Style Mode to MaxPaint3D with primitive resolution presets, face painting, vertex colors, and improved GLB export.</li>  
-    <li><strong>2026-05-09:</strong> Added experimental animation tools to MaxPaint3D. Still work in progress.</li>   
-    <li><strong>2026-05-08:</strong> Working on animation features in MaxPaint3D. This version is still experimental and not finished yet.</li>    
-    <li><strong>2026-05-03:</strong> Added fullscreen/home-screen support across all apps.</li>    
-    <li><strong>2026-05-03:</strong> Fixed remaining MaxPaint3D V1 bugs. Updated MaxPaint(2D) to v1.10 with improved clipboard image paste/canvas sizing behavior.</li>  
-    <li><strong>2026-05-02:</strong> Added MaxPaint3D V1.</li>
-  </ul>
-</section>    
- <a class="button" href="mailto:quantumstahl@gmail.com?subject=Quantumstahl site feedback">
-  Send feedback
-</a>   
-    
-    
-    
-<footer>
-  © 2026 QuantumStahl
-</footer>
-
+  </footer>
 </body>
 </html>
