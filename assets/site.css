@@ -163,3 +163,7 @@ p, li { overflow-wrap: anywhere; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
 }
+
+.screenshot-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.screenshot-pair .screenshot-media { height: auto; aspect-ratio: 10 / 7; }
+@media (max-width: 40rem) { .screenshot-pair { grid-template-columns: 1fr; } }

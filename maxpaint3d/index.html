@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>MaxPaint3D — Native 3D modeling in development | QuantumStahl</title>
-  <meta name="description" content="Follow MaxPaint3D, a native Swift and Metal 3D modeler in development for Apple platforms.">
+  <title>MaxPaint3D — Model and paint 3D assets | QuantumStahl</title>
+  <meta name="description" content="Build low-poly models, paint them directly, and export game-ready GLB files with MaxPaint3D for Mac, iPhone, and iPad.">
   <link rel="canonical" href="https://quantumstahl.com/maxpaint3d/">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v=maxpaint3d-beta">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="QuantumStahl">
-  <meta property="og:title" content="MaxPaint3D — Native 3D modeling in development | QuantumStahl">
-  <meta property="og:description" content="Follow MaxPaint3D, a native Swift and Metal 3D modeler in development for Apple platforms.">
+  <meta property="og:title" content="MaxPaint3D — Model and paint 3D assets | QuantumStahl">
+  <meta property="og:description" content="Build low-poly models, paint them directly, and export game-ready GLB files with MaxPaint3D for Mac, iPhone, and iPad.">
   <meta property="og:url" content="https://quantumstahl.com/maxpaint3d/">
   <meta property="og:image" content="https://quantumstahl.com/assets/social.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -33,37 +33,49 @@
 
     <section class="wrap hero product" aria-labelledby="product-title">
       <div class="hero-copy">
-        <p class="eyebrow">Under development</p>
+        <p class="eyebrow">TestFlight beta</p>
         <h1 id="product-title">MaxPaint3D</h1>
         <p class="lead feature-line">A native workspace for building and painting 3D assets.</p>
-        <p class="product-note">MaxPaint3D is an unreleased Swift and Metal project designed for Apple platforms, including Mac, iPhone, and iPad. There’s no release date yet.</p>
-        <p class="product-note">Planned as a free app with no ads, subscriptions, in-app purchases, or accounts.</p>
+        <p class="product-note">Build a low-poly prop on Mac, iPhone, or iPad. Paint directly on the model or in its UV layout, then export it as a GLB. MaxPaint3D is in beta and is not yet available on the App Store.</p>
+        <p class="product-note">Free, with no ads, subscriptions, in-app purchases, or accounts.</p>
       </div>
       <figure>
         <div class="art mesh-art"><img class="art-icon" src="/assets/maxpaint3d-mark.svg" alt="" width="240" height="240"></div>
-        <figcaption>MaxPaint3D website illustration</figcaption>
+        <figcaption>MaxPaint3D</figcaption>
       </figure>
     </section>
-    <section class="wrap section" aria-labelledby="development-title">
-      <div class="section-head"><h2 id="development-title">In the development build</h2></div>
+    <section class="wrap section" aria-labelledby="workflow-title">
+      <div class="section-head"><h2 id="workflow-title">From a few shapes to a painted game prop</h2></div>
       <div class="feature-grid">
-        <article class="feature"><h3>Metal viewport</h3><p>Orbit, pan, and zoom around a scene. Switch between perspective and orthographic views and between solid and wireframe drawing.</p></article>
-        <article class="feature"><h3>Primitives and transforms</h3><p>Add cubes, planes, spheres, cylinders, or cones. Move, rotate, and scale them to lay out a scene.</p></article>
-        <article class="feature"><h3>Native scene files</h3><p>Save and reopen a scene using the local <code>.maxpaint3d</code> format.</p></article>
-        <article class="feature"><h3>Mesh selection</h3><p>Pick visible vertices, edges, and faces on the selected object in the viewport.</p></article>
+        <article class="feature"><h3>Model</h3><p>Build from primitives. Move, scale, and rotate objects with handles, or edit individual vertices, edges, and faces.</p></article>
+        <article class="feature"><h3>Paint</h3><p>Brush right on the model or open UV Preview to paint on the flat texture. Turn on Pixel Mode for hard-edged artwork.</p></article>
+        <article class="feature"><h3>Export</h3><p>Save an editable scene, or export GLB. Keep materials separate or combine the model into one mesh with a shared texture atlas.</p></article>
       </div>
     </section>
-    <section class="wrap section" aria-labelledby="roadmap-title">
-      <div class="section-head"><h2 id="roadmap-title">Where it’s headed</h2></div>
-      <p class="lead">The goal is a workflow for game assets that takes you from modeling to UV unwrapping and texture painting.</p>
+    <section class="wrap section" aria-labelledby="screenshots-title">
+      <div class="section-head"><h2 id="screenshots-title">A chair made from simple shapes</h2></div>
+      <div class="screenshot-grid screenshot-pair">
+        <figure class="screenshot-card">
+          <a class="screenshot-media" href="/assets/screenshots/maxpaint3d/mac-chair-model.jpg" aria-label="View the modeling screenshot at full size">
+            <img src="/assets/screenshots/maxpaint3d/mac-chair-model.jpg" width="1600" height="1120" alt="A low-poly walnut chair in the MaxPaint3D modeling viewport on Mac, with its seat selected." loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>Modeling</strong><span>Mac</span></figcaption>
+        </figure>
+        <figure class="screenshot-card">
+          <a class="screenshot-media" href="/assets/screenshots/maxpaint3d/mac-chair-paint.jpg" aria-label="View the texture painting screenshot at full size">
+            <img src="/assets/screenshots/maxpaint3d/mac-chair-paint.jpg" width="1600" height="1120" alt="The same chair in MaxPaint3D on Mac with the Paint toolbox open." loading="lazy" decoding="async">
+          </a>
+          <figcaption><strong>Texture painting</strong><span>Mac</span></figcaption>
+        </figure>
+      </div>
     </section>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <p>QuantumStahl · Apps by Max</p>
       <ul class="footer-links">
-        <li><a href="/maxpaint/privacy.html">MaxPaint Privacy</a></li>
-        <li><a href="/maxpaint/support.html">MaxPaint Support</a></li>
+        <li><a href="/maxpaint3d/privacy.html">MaxPaint3D Privacy</a></li>
+        <li><a href="/contact/">Support</a></li>
       </ul>
     </div>
   </footer>
